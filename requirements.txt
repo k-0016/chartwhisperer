@@ -1,0 +1,12 @@
+numpy==1.26.4
+pillow==10.4.0
+transformers==4.44.2
+accelerate==0.34.2
+langchain==0.2.11
+langchain-community==0.2.10
+langchain-huggingface==0.0.3
+langchain-experimental==0.0.62
+sentence-transformers==3.1.1
+streamlit==1.37.1
+huggingface_hub==0.24.6
+# torch is installed separately (GPU vs CPU); do NOT pin here to keep Spaces flexible
